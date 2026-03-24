@@ -1,0 +1,1 @@
+print('PDF generator placeholder')

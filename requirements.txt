@@ -1,0 +1,10 @@
+streamlit
+openai
+requests
+reportlab
+schedule
+python-dotenv
+chromadb
+pandas
+matplotlib
+altair
